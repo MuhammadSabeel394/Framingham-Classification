@@ -59,6 +59,8 @@ streamlit run app.py
 
 ## Author
 GitHub: MuhammadSabeel394
+## Live deploy link
+-- https://framingham-classification.streamlit.app/
 
 ## Disclaimer
 This project is for educational purposes only and is not intended for medical diagnosis.
